@@ -99,6 +99,15 @@
     "work": "Liella!"
   },
   {
+    "id": "LL-bp8-001",
+    "name": "矢澤にこ",
+    "kind": "member",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/LL-bp8-001-R2.png",
+    "rarity": "R2"
+  },
+  {
     "id": "PL!-PR-001",
     "name": "高坂穂乃果",
     "product": "",
@@ -1492,6 +1501,168 @@
     "product": "",
     "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP06/PL!-bp6-024-L.png",
     "rarity": "L"
+  },
+  {
+    "id": "PL!-bp8-001",
+    "name": "高坂穂乃果",
+    "kind": "member",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-001-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!-bp8-002",
+    "name": "絢瀬絵里",
+    "kind": "member",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-002-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!-bp8-003",
+    "name": "南ことり",
+    "kind": "member",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-003-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!-bp8-004",
+    "name": "園田海未",
+    "kind": "member",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-004-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!-bp8-005",
+    "name": "星空凛",
+    "kind": "member",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-005-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!-bp8-006",
+    "name": "西木野真姫",
+    "kind": "member",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-006-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!-bp8-007",
+    "name": "東條希",
+    "kind": "member",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-007-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!-bp8-008",
+    "name": "小泉花陽",
+    "kind": "member",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-008-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!-bp8-009",
+    "name": "矢澤にこ",
+    "kind": "member",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-009-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!-bp8-010",
+    "name": "高坂穂乃果",
+    "kind": "member",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-010-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!-bp8-011",
+    "name": "絢瀬絵里",
+    "kind": "member",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-011-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!-bp8-012",
+    "name": "南ことり",
+    "kind": "member",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-012-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!-bp8-013",
+    "name": "園田海未",
+    "kind": "member",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-013-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!-bp8-014",
+    "name": "星空凛",
+    "kind": "member",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-014-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!-bp8-015",
+    "name": "西木野真姫",
+    "kind": "member",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-015-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!-bp8-016",
+    "name": "東條希",
+    "kind": "member",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-016-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!-bp8-017",
+    "name": "小泉花陽",
+    "kind": "member",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-017-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!-bp8-018",
+    "name": "矢澤にこ",
+    "kind": "member",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-018-N.png",
+    "rarity": "N"
   },
   {
     "id": "PL!-pb1-001",
