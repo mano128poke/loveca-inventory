@@ -100,9 +100,9 @@
   },
   {
     "id": "LL-bp8-001",
-    "name": "矢澤にこ",
+    "name": "セラス 柳田 リリエンフェルト",
     "kind": "member",
-    "work": "μ's",
+    "work": "蓮ノ空",
     "product": "",
     "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/LL-bp8-001-R2.png",
     "rarity": "R2"
@@ -4212,6 +4212,150 @@
     "rarity": "L"
   },
   {
+    "id": "PL!HS-bp8-001",
+    "name": "日野下花帆",
+    "kind": "member",
+    "work": "蓮ノ空",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!HS-bp8-001-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!HS-bp8-002",
+    "name": "村野さやか",
+    "kind": "member",
+    "work": "蓮ノ空",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!HS-bp8-002-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!HS-bp8-003",
+    "name": "大沢瑠璃乃",
+    "kind": "member",
+    "work": "蓮ノ空",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!HS-bp8-003-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!HS-bp8-004",
+    "name": "百生吟子",
+    "kind": "member",
+    "work": "蓮ノ空",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!HS-bp8-004-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!HS-bp8-005",
+    "name": "徒町小鈴",
+    "kind": "member",
+    "work": "蓮ノ空",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!HS-bp8-005-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!HS-bp8-006",
+    "name": "安養寺姫芽",
+    "kind": "member",
+    "work": "蓮ノ空",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!HS-bp8-006-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!HS-bp8-007",
+    "name": "セラス 柳田 リリエンフェルト",
+    "kind": "member",
+    "work": "蓮ノ空",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!HS-bp8-007-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!HS-bp8-008",
+    "name": "桂城泉",
+    "kind": "member",
+    "work": "蓮ノ空",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!HS-bp8-008-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!HS-bp8-009",
+    "name": "日野下花帆",
+    "kind": "member",
+    "work": "蓮ノ空",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!HS-bp8-009-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!HS-bp8-010",
+    "name": "村野さやか",
+    "kind": "member",
+    "work": "蓮ノ空",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!HS-bp8-010-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!HS-bp8-011",
+    "name": "大沢瑠璃乃",
+    "kind": "member",
+    "work": "蓮ノ空",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!HS-bp8-011-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!HS-bp8-012",
+    "name": "百生吟子",
+    "kind": "member",
+    "work": "蓮ノ空",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!HS-bp8-012-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!HS-bp8-013",
+    "name": "徒町小鈴",
+    "kind": "member",
+    "work": "蓮ノ空",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!HS-bp8-013-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!HS-bp8-014",
+    "name": "安養寺姫芽",
+    "kind": "member",
+    "work": "蓮ノ空",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!HS-bp8-014-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!HS-bp8-015",
+    "name": "セラス 柳田 リリエンフェルト",
+    "kind": "member",
+    "work": "蓮ノ空",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!HS-bp8-015-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!HS-bp8-016",
+    "name": "桂城泉",
+    "kind": "member",
+    "work": "蓮ノ空",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!HS-bp8-016-N.png",
+    "rarity": "N"
+  },
+  {
     "id": "PL!HS-cl1-001",
     "name": "日野下花帆",
     "product": "",
@@ -6973,6 +7117,222 @@
     "product": "",
     "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP07/PL!N-bp7-031-L.png",
     "rarity": "L"
+  },
+  {
+    "id": "PL!N-bp8-001",
+    "name": "上原歩夢",
+    "kind": "member",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-001-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!N-bp8-002",
+    "name": "中須かすみ",
+    "kind": "member",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-002-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!N-bp8-003",
+    "name": "桜坂しずく",
+    "kind": "member",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-003-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!N-bp8-004",
+    "name": "朝香果林",
+    "kind": "member",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-004-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!N-bp8-005",
+    "name": "宮下愛",
+    "kind": "member",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-005-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!N-bp8-006",
+    "name": "近江彼方",
+    "kind": "member",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-006-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!N-bp8-007",
+    "name": "優木せつ菜",
+    "kind": "member",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-007-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!N-bp8-008",
+    "name": "エマ・ヴェルデ",
+    "kind": "member",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-008-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!N-bp8-009",
+    "name": "天王寺璃奈",
+    "kind": "member",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-009-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!N-bp8-010",
+    "name": "三船栞子",
+    "kind": "member",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-010-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!N-bp8-011",
+    "name": "ミア・テイラー",
+    "kind": "member",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-011-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!N-bp8-012",
+    "name": "鐘嵐珠",
+    "kind": "member",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-012-P.png",
+    "rarity": "P"
+  },
+  {
+    "id": "PL!N-bp8-013",
+    "name": "上原歩夢",
+    "kind": "member",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-013-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!N-bp8-014",
+    "name": "中須かすみ",
+    "kind": "member",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-014-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!N-bp8-015",
+    "name": "桜坂しずく",
+    "kind": "member",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-015-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!N-bp8-016",
+    "name": "朝香果林",
+    "kind": "member",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-016-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!N-bp8-017",
+    "name": "宮下愛",
+    "kind": "member",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-017-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!N-bp8-018",
+    "name": "近江彼方",
+    "kind": "member",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-018-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!N-bp8-019",
+    "name": "優木せつ菜",
+    "kind": "member",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-019-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!N-bp8-020",
+    "name": "エマ・ヴェルデ",
+    "kind": "member",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-020-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!N-bp8-021",
+    "name": "天王寺璃奈",
+    "kind": "member",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-021-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!N-bp8-022",
+    "name": "三船栞子",
+    "kind": "member",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-022-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!N-bp8-023",
+    "name": "ミア・テイラー",
+    "kind": "member",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-023-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!N-bp8-024",
+    "name": "鐘嵐珠",
+    "kind": "member",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-024-N.png",
+    "rarity": "N"
   },
   {
     "id": "PL!N-pb1-001",
