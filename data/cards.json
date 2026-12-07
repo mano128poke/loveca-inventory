@@ -1665,6 +1665,69 @@
     "rarity": "N"
   },
   {
+    "id": "PL!-bp8-019",
+    "name": "友情ノーチェンジ",
+    "kind": "live",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-019-L.png",
+    "rarity": "L"
+  },
+  {
+    "id": "PL!-bp8-020",
+    "name": "ぶる～べりぃ♡とれいん",
+    "kind": "live",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-020-L.png",
+    "rarity": "L"
+  },
+  {
+    "id": "PL!-bp8-021",
+    "name": "それは僕たちの奇跡",
+    "kind": "live",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-021-L.png",
+    "rarity": "L"
+  },
+  {
+    "id": "PL!-bp8-022",
+    "name": "Hello,星を数えて",
+    "kind": "live",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-022-L.png",
+    "rarity": "L"
+  },
+  {
+    "id": "PL!-bp8-023",
+    "name": "Snow halation",
+    "kind": "live",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-023-L.png",
+    "rarity": "L"
+  },
+  {
+    "id": "PL!-bp8-024",
+    "name": "SUNNY DAY SONG",
+    "kind": "live",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-024-L.png",
+    "rarity": "L"
+  },
+  {
+    "id": "PL!-bp8-025",
+    "name": "にこぷり♡女子道",
+    "kind": "live",
+    "work": "μ's",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!-bp8-025-L.png",
+    "rarity": "L"
+  },
+  {
     "id": "PL!-pb1-001",
     "name": "高坂穂乃果",
     "product": "",
@@ -4354,6 +4417,69 @@
     "product": "",
     "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!HS-bp8-016-N.png",
     "rarity": "N"
+  },
+  {
+    "id": "PL!HS-bp8-017",
+    "name": "Bloom the smile, Bloom the dream!",
+    "kind": "live",
+    "work": "蓮ノ空",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!HS-bp8-017-L.png",
+    "rarity": "L"
+  },
+  {
+    "id": "PL!HS-bp8-018",
+    "name": "Holiday∞Holiday",
+    "kind": "live",
+    "work": "蓮ノ空",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!HS-bp8-018-L.png",
+    "rarity": "L"
+  },
+  {
+    "id": "PL!HS-bp8-019",
+    "name": "不思議と君とライブラリー",
+    "kind": "live",
+    "work": "蓮ノ空",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!HS-bp8-019-L.png",
+    "rarity": "L"
+  },
+  {
+    "id": "PL!HS-bp8-020",
+    "name": "アイシイ",
+    "kind": "live",
+    "work": "蓮ノ空",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!HS-bp8-020-L.png",
+    "rarity": "L"
+  },
+  {
+    "id": "PL!HS-bp8-021",
+    "name": "みらくりえーしょん",
+    "kind": "live",
+    "work": "蓮ノ空",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!HS-bp8-021-L.png",
+    "rarity": "L"
+  },
+  {
+    "id": "PL!HS-bp8-022",
+    "name": "トモダチになれる場所",
+    "kind": "live",
+    "work": "蓮ノ空",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!HS-bp8-022-L.png",
+    "rarity": "L"
+  },
+  {
+    "id": "PL!HS-bp8-023",
+    "name": "EdelinieN",
+    "kind": "live",
+    "work": "蓮ノ空",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!HS-bp8-023-L.png",
+    "rarity": "L"
   },
   {
     "id": "PL!HS-cl1-001",
@@ -7333,6 +7459,69 @@
     "product": "",
     "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-024-N.png",
     "rarity": "N"
+  },
+  {
+    "id": "PL!N-bp8-025",
+    "name": "虹色Passions！",
+    "kind": "live",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-025-L.png",
+    "rarity": "L"
+  },
+  {
+    "id": "PL!N-bp8-026",
+    "name": "Solitude Rain",
+    "kind": "live",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-026-L.png",
+    "rarity": "L"
+  },
+  {
+    "id": "PL!N-bp8-027",
+    "name": "約束になれ僕らの歌",
+    "kind": "live",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-027-L.png",
+    "rarity": "L"
+  },
+  {
+    "id": "PL!N-bp8-028",
+    "name": "Dress Code",
+    "kind": "live",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-028-L.png",
+    "rarity": "L"
+  },
+  {
+    "id": "PL!N-bp8-029",
+    "name": "Circle of Love",
+    "kind": "live",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-029-L.png",
+    "rarity": "L"
+  },
+  {
+    "id": "PL!N-bp8-030",
+    "name": "Stay",
+    "kind": "live",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-030-L.png",
+    "rarity": "L"
+  },
+  {
+    "id": "PL!N-bp8-031",
+    "name": "Eutopia",
+    "kind": "live",
+    "work": "虹ヶ咲",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/BP08/PL!N-bp8-031-L.png",
+    "rarity": "L"
   },
   {
     "id": "PL!N-pb1-001",
