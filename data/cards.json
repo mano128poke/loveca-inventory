@@ -9497,8 +9497,8 @@
     "kind": "live",
     "work": "Aqours",
     "product": "",
-    "image": "https://llofficial-cardgame.com/wordpress/wp-content/images/cardlist/BP03/PL!S-bp3-L-019-L.png",
-    "rarity": "L"
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/PBLS02/PL!S-bp3-019-SRL.png",
+    "rarity": "SRL"
   },
   {
     "id": "PL!S-bp3-020",
@@ -9506,8 +9506,8 @@
     "kind": "live",
     "work": "Aqours",
     "product": "",
-    "image": "https://llofficial-cardgame.com/wordpress/wp-content/images/cardlist/BP03/PL!S-bp3-L-020-L.png",
-    "rarity": "L"
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/PBLS02/PL!S-bp3-020-SRL.png",
+    "rarity": "SRL"
   },
   {
     "id": "PL!S-bp3-021",
@@ -9515,8 +9515,8 @@
     "kind": "live",
     "work": "Aqours",
     "product": "",
-    "image": "https://llofficial-cardgame.com/wordpress/wp-content/images/cardlist/BP03/PL!S-bp3-L-021-L.png",
-    "rarity": "L"
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/PBLS02/PL!S-bp3-021-SRL.png",
+    "rarity": "SRL"
   },
   {
     "id": "PL!S-bp3-022",
@@ -9524,8 +9524,8 @@
     "kind": "live",
     "work": "Aqours",
     "product": "",
-    "image": "https://llofficial-cardgame.com/wordpress/wp-content/images/cardlist/BP03/PL!S-bp3-L-022-L.png",
-    "rarity": "L"
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/PBLS02/PL!S-bp3-022-SRL.png",
+    "rarity": "SRL"
   },
   {
     "id": "PL!S-bp3-023",
@@ -9533,8 +9533,8 @@
     "kind": "live",
     "work": "Aqours",
     "product": "",
-    "image": "https://llofficial-cardgame.com/wordpress/wp-content/images/cardlist/BP03/PL!S-bp3-L-023-L.png",
-    "rarity": "L"
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/PBLS02/PL!S-bp3-023-SRL.png",
+    "rarity": "SRL"
   },
   {
     "id": "PL!S-bp3-024",
@@ -9542,8 +9542,8 @@
     "kind": "live",
     "work": "Aqours",
     "product": "",
-    "image": "https://llofficial-cardgame.com/wordpress/wp-content/images/cardlist/BP03/PL!S-bp3-L-024-L.png",
-    "rarity": "L"
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/PBLS02/PL!S-bp3-024-SECL.png",
+    "rarity": "SECL"
   },
   {
     "id": "PL!S-bp3-025",
@@ -9551,8 +9551,8 @@
     "kind": "live",
     "work": "Aqours",
     "product": "",
-    "image": "https://llofficial-cardgame.com/wordpress/wp-content/images/cardlist/BP03/PL!S-bp3-L-025-L.png",
-    "rarity": "L"
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/PBLS02/PL!S-bp3-025-SRL.png",
+    "rarity": "SRL"
   },
   {
     "id": "PL!S-bp5-001",
@@ -10768,7 +10768,7 @@
   },
   {
     "id": "PL!S-pb1-024",
-    "name": "僕らの走ってきた道は…",
+    "name": "僕らの走ってきた道は・・・",
     "kind": "live",
     "work": "Aqours",
     "product": "",
