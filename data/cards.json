@@ -10776,6 +10776,33 @@
     "rarity": "L"
   },
   {
+    "id": "PL!S-pb2-040",
+    "name": "Braveheart Coaster",
+    "kind": "live",
+    "work": "Aqours",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/PBLS02/PL!S-pb2-040-L.png",
+    "rarity": "L"
+  },
+  {
+    "id": "PL!S-pb2-041",
+    "name": "Amazing Travel DNA",
+    "kind": "live",
+    "work": "Aqours",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/PBLS02/PL!S-pb2-041-L.png",
+    "rarity": "L"
+  },
+  {
+    "id": "PL!S-pb2-042",
+    "name": "New Romantic Sailors",
+    "kind": "live",
+    "work": "Aqours",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/PBLS02/PL!S-pb2-042-L.png",
+    "rarity": "L"
+  },
+  {
     "id": "PL!S-sd1-001",
     "name": "高海千歌",
     "product": "",
