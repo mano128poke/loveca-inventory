@@ -3120,6 +3120,15 @@
     "rarity": "PR"
   },
   {
+    "id": "PL!HS-PR-044",
+    "name": "徒町小鈴",
+    "kind": "member",
+    "work": "蓮ノ空",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/PR/PL!HS-PR-044-PR.png",
+    "rarity": "PR"
+  },
+  {
     "id": "PL!HS-bp1-001",
     "name": "日野下花帆",
     "product": "",
@@ -10947,6 +10956,15 @@
     "rarity": "R"
   },
   {
+    "id": "PL!S-pb2-019",
+    "name": "高海千歌",
+    "kind": "member",
+    "work": "Aqours",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/PBLS02/PL!S-pb2-019-N.png",
+    "rarity": "N"
+  },
+  {
     "id": "PL!S-pb2-020",
     "name": "桜内梨子",
     "kind": "member",
@@ -11046,12 +11064,57 @@
     "rarity": "N"
   },
   {
+    "id": "PL!S-pb2-031",
+    "name": "黒澤ダイヤ",
+    "kind": "member",
+    "work": "Aqours",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/PBLS02/PL!S-pb2-031-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!S-pb2-032",
+    "name": "渡辺曜",
+    "kind": "member",
+    "work": "Aqours",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/PBLS02/PL!S-pb2-032-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!S-pb2-033",
+    "name": "津島善子",
+    "kind": "member",
+    "work": "Aqours",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/PBLS02/PL!S-pb2-033-N.png",
+    "rarity": "N"
+  },
+  {
     "id": "PL!S-pb2-034",
     "name": "国木田花丸",
     "kind": "member",
     "work": "Aqours",
     "product": "",
     "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/PBLS02/PL!S-pb2-034-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!S-pb2-035",
+    "name": "小原鞠莉",
+    "kind": "member",
+    "work": "Aqours",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/PBLS02/PL!S-pb2-035-N.png",
+    "rarity": "N"
+  },
+  {
+    "id": "PL!S-pb2-036",
+    "name": "黒澤ルビィ",
+    "kind": "member",
+    "work": "Aqours",
+    "product": "",
+    "image": "https://raw.githubusercontent.com/wlt233/llocg_db/master/img/cards/PBLS02/PL!S-pb2-036-N.png",
     "rarity": "N"
   },
   {
